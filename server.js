@@ -361,5 +361,6 @@ https.createServer({
   key: fs.readFileSync('server.key'),
   cert: fs.readFileSync('server.crt')
 }, server).listen(8000, () => {
-   console.log("API disponível em https://localhost:8000")
+   console.log("Boas-vindas à API do AllBooks")
+   console.log("API disponível através da url https://localhost:8000")
 })
